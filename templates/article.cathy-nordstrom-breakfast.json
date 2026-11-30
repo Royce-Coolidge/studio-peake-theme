@@ -33,8 +33,8 @@
         "image_7fkBP7": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/studiopeake-news-and-views-five-years-of-studio-peake-hero_f1277e28-fdb9-40a3-8e97-725ed9f97be6.jpg",
-            "mobile_image": "shopify://shop_images/studiopeake-news-and-views-five-years-of-studio-peake_1.jpg",
+            "image": "shopify://shop_images/studiopeake-news-cathy-nordstrom-breakfast-18.jpg",
+            "mobile_image": "shopify://shop_images/studiopeake-news-cathy-nordstrom-breakfast-18.jpg",
             "subheading": "",
             "title": "",
             "mobile_text_position": "place-self-center text-center",
@@ -81,8 +81,8 @@
         "image_with_text_AUBd9h": {
           "type": "image_with_text",
           "settings": {
-            "title": "{{ article.title }}",
-            "heading_tag": "h1",
+            "title": "A little bit of Stockholm in Hammersmith",
+            "heading_tag": "h2",
             "content": "",
             "link_url": "",
             "link_text": "",
@@ -95,7 +95,7 @@
           "settings": {
             "title": "",
             "heading_tag": "h3",
-            "content": "<p>Last night we celebrated five years of Studio Peake, and it was one of those evenings that felt genuinely special—full of familiar faces, brilliant conversation, and a room filled with the people who have helped shape the studio into what it is today.</p><p>We hosted a party with our suppliers, supporters and friends, and it was such a joy to have everyone together in one place. It felt like a rare moment to pause, reflect, and properly appreciate just how much has gone into building the studio over the last five years.</p>",
+            "content": "<p>We recently gathered friends, clients and industry colleagues at our studio for a&nbsp;breakfast&nbsp;celebrating the UK launch of my friend&nbsp;Cathy&nbsp;Nordström’s new collection, Trove.</p>",
             "link_url": "",
             "link_text": "",
             "compact_text": false,
@@ -133,7 +133,7 @@
           "type": "image",
           "settings": {
             "color_scheme": "",
-            "image": "shopify://shop_images/studiopeake-news-and-views-five-years-of-studio-peake-01.jpg",
+            "image": "shopify://shop_images/studiopeake-news-cathy-nordstrom-breakfast-10.jpg",
             "column_count": "8",
             "row_count": 2,
             "title": "",
@@ -169,7 +169,7 @@
           "type": "image",
           "settings": {
             "color_scheme": "",
-            "image": "shopify://shop_images/studiopeake-news-and-views-five-years-of-studio-peake-06_3ad80753-643c-4aa3-af3f-c92a220de0f7.jpg",
+            "image": "shopify://shop_images/studiopeake-news-cathy-nordstrom-breakfast-17.jpg",
             "column_count": "4",
             "row_count": 1,
             "title": "",
@@ -205,7 +205,7 @@
           "type": "image",
           "settings": {
             "color_scheme": "",
-            "image": "shopify://shop_images/studiopeake-news-and-views-five-years-of-studio-peake-09_e8b9547d-586e-4cfe-ab59-a60cbf523dac.jpg",
+            "image": "shopify://shop_images/studiopeake-news-cathy-nordstrom-breakfast-13.jpg",
             "column_count": "4",
             "row_count": 1,
             "title": "",
@@ -268,7 +268,7 @@
         "richtext_8djb6F": {
           "type": "richtext",
           "settings": {
-            "content": "<p>Because while Studio Peake may have started with me, it certainly hasn’t grown because of me alone.</p><p>The truth is, the studio is here because of the incredible people we work with. Without each and every one of them, Studio Peake simply wouldn’t be what it is today. The past five years have been an exciting journey and a constant learning curve—one that never seems to flatten out—and it’s been made possible by the talent, expertise and support of those around us.</p><p>Over time, I’ve realised something very clearly: every project is only ever as good as the people you’re working with. We care deeply about quality and detail, and we hold ourselves to very high standards. We want to work with the best—and we are so lucky that we do.</p><p>We are endlessly grateful to the architects, landscape designers, lighting designers, project managers and contractors we collaborate with. Their professionalism, experience and creative thinking elevate every project and make the process not only smoother, but genuinely enjoyable.</p><p>We also owe so much to the suppliers and makers we rely on—people whose creativity, knowledge, craftsmanship and eye for detail constantly inspire us. Their work is what brings our ideas to life, and their expertise is something we lean on hugely throughout every stage of a project.</p>"
+            "content": "<p>I first met&nbsp;Cathy&nbsp;through my work in Stockholm, and her fabrics have since found their way into so many of our projects, from English country houses to London townhouses. I love the warmth and character of her prints, and the ease with which they sit alongside other patterns.</p><p>What particularly resonates with me about Trove is the story behind it. The collection began with a rather serendipitous auction purchase, a treasure trove of art books, textile manuals and museum pamphlets documenting craftsmanship from across the world. Someone’s lifetime of collecting became the starting point for an entirely new creative endeavour. I find something rather wonderful about that.</p><p>It was lovely to see the collection come to life in our studio, with fabrics and wallpapers displayed alongside some of the original treasures that inspired them. One of the great pleasures of my job is the friendships that have grown out of a shared love of design, and this morning felt like a particularly special celebration of that.</p><p>A huge thank you to&nbsp;Cathy&nbsp;for bringing a little bit of her world into ours, and to the team at Burnt for keeping us all so beautifully fed.&nbsp;</p>"
           }
         }
       },
@@ -282,7 +282,7 @@
       "settings": {
         "color_scheme": "scheme-7b22112a-e5d0-4011-8d76-009305168e80",
         "separate_section_with_border": false,
-        "image": "shopify://shop_images/studiopeake-news-and-views-five-years-of-studio-peake-07_1b3ada4e-6fa7-40bf-97fd-d84d1b2ce3aa.jpg",
+        "image": "shopify://shop_images/studiopeake-news-cathy-nordstrom-breakfast-70.jpg",
         "reveal_on_scroll": true,
         "image_position": "end",
         "content_width": "md",
