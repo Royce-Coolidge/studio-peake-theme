@@ -374,7 +374,7 @@
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/studiopeake-projects-residential-grade-II-listed-612.jpg",
-            "mobile_image": "shopify://shop_images/studiopeake-projects-residential-grade-II-listed-60.jpg",
+            "mobile_image": "shopify://shop_images/crop-studiopeake-projects-residential-grade-II-listed-60.jpg",
             "subheading": "",
             "title": "Grade II Listed Historic House",
             "mobile_text_position": "place-self-end-start text-start",
